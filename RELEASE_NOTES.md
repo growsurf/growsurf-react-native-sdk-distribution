@@ -1,5 +1,12 @@
 # Release notes
 
+## 0.3.4
+
+- Updates the native iOS and Android SDKs that this package includes.
+- `getCampaign` accepts an optional `participantToken`. Pass a participant token to get rewards for that participant's reward group. Without one, it returns Default rewards.
+- Campaign Reward `groupId` names the reward group that a reward belongs to. It is `null` for Default rewards.
+- Native dependencies: GrowSurfSDK 0.10.6 and com.growsurf:growsurf-android-sdk:0.10.6.
+
 ## 0.3.3
 
 - Adds optional `groupCode` to attribution: the reward group signup code (`grsf_group`) from a referral link.
